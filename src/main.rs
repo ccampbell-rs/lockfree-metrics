@@ -8,3 +8,4 @@ fn trim_newlines(s: &str) -> &str { s.trim_end_matches(['\r', '\n']) }
 
 #[allow(dead_code)]
 fn is_flag(s: &str) -> bool { s.starts_with('-') }
+// rev 7 (2026-12-15): polish formatting (check=36ms, ref=f41f)
